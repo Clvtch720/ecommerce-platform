@@ -841,3 +841,5 @@ Compose reads `POSTGRES_PASSWORD` (required), `POSTGRES_USER`, `POSTGRES_DB`, `P
   them up.
 - **End to end tests** with Playwright in CI, covering the main flows, image delivery and both
   themes.
+
+updated 2026.12.9
